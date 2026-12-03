@@ -2,9 +2,9 @@
 
 API REST sencilla construida con **FastAPI** y **MongoDB** para registrar, consultar, actualizar y eliminar aprendices. Incluye una interfaz de consola (CLI) para consumirla y está desplegada en **Render**.
 
-- **API en producción:** https://t1-fastapi.onrender.com
-- **Documentación interactiva (Swagger):** https://t1-fastapi.onrender.com/docs
-- **Repositorio:** https://github.com/johndaviddiax-ai/t1_fastapi
+- **API en producción:** https://t1-pyfastapy-1.onrender.com
+- **Documentación interactiva (Swagger):** https://t1-pyfastapy-1.onrender.com/docs
+- **Repositorio:** https://github.com/alejacantero/t1_pyfastapy
 
 > La API está en el plan gratuito de Render: si lleva un rato sin uso, la primera petición puede tardar entre 30 y 60 segundos en responder.
 
@@ -31,26 +31,26 @@ API REST sencilla construida con **FastAPI** y **MongoDB** para registrar, consu
 
 ## Estructura del proyecto
 
-```
+```text
 t1_api/
-├── data/                  # Datos del proyecto
+├── data/
 ├── src/
 │   ├── models/
-│   │   ├── database.py    # Conexión con MongoDB
-│   │   └── model.py       # Modelos Pydantic (TraineeModel, TraineeUpdateModel)
+│   │   ├── database.py
+│   │   └── model.py
 │   ├── templates/
-│   │   └── controllers.py # Lógica de negocio: operaciones CRUD sobre la base de datos
+│   │   └── controllers.py
 │   ├── views/
-│   │   └── views.py       # Interfaz de consola (CLI) para consumir la API
-│   └── main.py            # Aplicación FastAPI y definición de las rutas
+│   │   └── views.py
+│   └── main.py
 ├── test/
-│   └── test_main.py       # Pruebas de la API
-├── venv/                  # Entorno virtual (no se sube a GitHub)
-├── .env                   # Variables de entorno (no se sube a GitHub)
-├── .gitignore             # Archivos y carpetas que Git ignora
-├── README.md              # Este archivo
-├── requirements.txt       # Dependencias del proyecto
-└── structure.sh           # Script para generar la estructura de carpetas
+│   └── test_main.py
+├── venv/
+├── .env
+├── .gitignore
+├── README.md
+├── requirements.txt
+└── structure.sh
 ```
 
 ### Cómo se organiza el código
@@ -116,8 +116,8 @@ Códigos de error frecuentes:
 1. **Clonar el repositorio**
 
    ```bash
-   git clone https://github.com/johndaviddiax-ai/t1_fastapi.git
-   cd t1_fastapi
+   git clone https://github.com/alejacantero/t1_pyfastapy.git
+   cd t1_pyfastapy
    ```
 
 2. **Crear y activar el entorno virtual**
@@ -200,4 +200,4 @@ pytest
 
 ## Autor
 
-Proyecto desarrollado por **John David Diaz Ficha: 3494620** como práctica de desarrollo de APIs con FastAPI.
+Proyecto desarrollado por **Alejandra Londoño Cantero** como práctica de desarrollo de APIs con FastAPI.
